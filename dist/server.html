@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOOD TRACKER</title>
+</head>
+
+<body>
+    <main>
+        <!-- <section>
+            <form action="">
+                <input type="text" value="name" id="name">
+                <button type="submit">send</button>
+            </form>
+        </section> -->
+        <button id="btn">my event</button>
+        <button id="stop">stop</button>
+    </main>
+
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <!-- <script src="/socket.io/socket.io.js"></script> -->
+
+    <button></button>
+    <button></button>
+    <button></button>
+    <script>
+        const socket = io();
+
+
+
+
+        socket.on('connect', () => {
+            // const course = prompt('course apa yang your want ?')
+            // console.log(socket.id);
+
+            // switch (course) {
+            //     case 'programming':
+            //         socket.emit('join progamming')
+            //         break
+            //     case 'DSA':
+            //         socket.emit('join DSA')
+            //         break
+            //     case 'network':
+            //         socket.emit('join network')
+            //         break
+            // }
+
+        })
+
+
+    </script>
+</body>
+
+</html>
